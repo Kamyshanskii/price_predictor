@@ -1,0 +1,42 @@
+# Original competition data
+# data/
+
+# Trained model weights
+artifacts/avito_final_research_v4_full_20261213_023522/
+*.pt
+*.safetensors
+
+# HuggingFace models and generated artifacts
+artifacts/hf_cache/
+artifacts/avito_final_submission/
+artifacts/llm_hybrid_research/
+
+# Cached test predictions
+artifacts_cache/
+
+# Reference predictions
+references/answer_v3.csv
+
+# Historical experiment archive
+research/Avito_NLP_server_source_bundle.zip
+
+# Runtime
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+outputs/
+
+# Downloaded pretrained models and runtime artifacts
+/artifacts/
+/artifacts_cache/
+
+# Model checkpoints
+*.pt
+*.safetensors
+*.part
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

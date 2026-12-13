@@ -1,0 +1,14 @@
+# Validated environment: Python 3.11.18, pandas 2.2.3,
+# torch 2.11.0+cu128, transformers 4.57.3, CUDA GPU.
+# Install PyTorch separately using the wheel/index matching the server CUDA runtime.
+numpy>=1.26
+pandas==2.2.3
+scikit-learn>=1.4
+tqdm>=4.66
+transformers==4.57.3
+accelerate>=1.2
+peft>=0.15
+safetensors>=0.4
+sentencepiece>=0.2
+ipykernel>=6.29
+jupyter>=1.0
